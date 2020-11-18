@@ -1,4 +1,0 @@
-`IF MO25(7)=1 THEN
-'
-ENDIF
-`
